@@ -92,4 +92,8 @@ The ZIP can contain your reference voice, transcript, script and settings. **Cle
 
 Run `python -m unittest discover -s tests -v` with Python 3.10+ from the repository root. These checks use the standard library and do not install models. See [contribution notes](CONTRIBUTING.md) for GPU checks.
 
-Shiv Murmu adapted and reviewed AI-assisted code for Kaggle. The notebook downloads third-party software and models. Their respective terms apply. No project license has been selected yet.
+Shiv Murmu adapted and reviewed AI-assisted code for Kaggle.
+
+## License
+
+Voice Lab's original code and documentation are available under the [MIT License](LICENSE). Third-party libraries and model weights remain subject to their own licenses. This license grants no rights to anyone’s voice or recordings.
